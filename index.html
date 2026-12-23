@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptography Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cryptography Algorithms</h1>
+    <p>Select an algorithm to encrypt or decrypt your message.</p>
+
+    <div class="container">
+
+        <label>Select Algorithm:</label>
+        <select id="algorithm">
+            <option value="keyword">Keyword Substitution</option>
+            <option value="bifid">Bifid Cipher</option>
+            <option value="elgamal">ElGamal Cipher</option>
+        </select>
+
+        <label>Enter Message:</label>
+        <textarea id="message" placeholder="Enter your message"></textarea>
+
+        <div id="keywordField">
+            <label>Enter Keyword:</label>
+            <input type="text" id="keyword" placeholder="Enter keyword">
+        </div>
+
+        <div id="periodField">
+            <label>Enter Period:</label>
+            <input type="number" id="period" value="5" min="1">
+        </div>
+
+        <button id="encryptBtn">Encrypt</button>
+        <button id="decryptBtn">Decrypt</button>
+
+        <label>Output:</label>
+        <textarea id="output" readonly></textarea>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
